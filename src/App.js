@@ -1,13 +1,15 @@
 //import logo from './logo.svg';
-import './App.css';
-import MainGoal from './MainGoal';
+import './index.css';
+import CourseGoal from './CourseGoal';
 
 function App() {
   return (
-    <div className="app">
-      <h1 className="h1">TIME TO PRACTICE!</h1>
+    <div id="app">
+      <h1>TIME TO PRACTICE</h1>
+      <h2>One course, many goals! 🎯</h2>
+      <CourseGoal title="Learn React" description="In-depth." />
+      <CourseGoal title="Master React" description="Becoming an expert." />
       
-      <MainGoal />
     </div>
   );
 }
